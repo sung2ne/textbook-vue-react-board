@@ -1,6 +1,17 @@
 import { createRouter, createWebHistory } from 'vue-router';
+import PostList from '@/views/PostList.vue';
 
-const routes = [];
+const routes = [
+  {
+    path: '/',
+    redirect: '/posts'
+  },
+  {
+    path: '/posts',
+    name: 'PostList',
+    component: PostList
+  }
+];
 
 const router = createRouter({
   history: createWebHistory(),

@@ -1,9 +1,7 @@
 <template>
-  <div>
-    <RouterView />
-  </div>
+  <Greeting />
 </template>
 
 <script setup>
-import { RouterView } from 'vue-router';
+import Greeting from './components/Greeting.vue';
 </script>

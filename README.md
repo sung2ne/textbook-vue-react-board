@@ -1,54 +1,88 @@
-# 소설처럼 읽는 Vue vs React - 실습 코드
+# 소설처럼 읽는 Vue vs React
 
-[위키독스 교재](https://wikidocs.net/book/18946)의 실습 코드 저장소입니다.
+> 위키독스 교재: https://wikidocs.net/book/18946
 
-Express 백엔드 API를 공유하면서, 같은 기능을 Vue 3와 React로 각각 구현하여 두 프레임워크를 직접 비교합니다.
-
-## 사용 방법
-
-원하는 챕터의 브랜치를 체크아웃하면 해당 시점까지의 완성된 프로젝트를 받을 수 있습니다.
-
-```bash
-# 저장소 클론
-git clone https://github.com/sung2ne/textbook-vue-react-board.git
-cd textbook-vue-react-board
-
-# 원하는 챕터로 이동
-git checkout part04/chapter-02   # PART 04의 02장까지 완성된 코드
-```
+Express 백엔드 API를 공유하면서 같은 기능을 Vue 3와 React로 각각 구현하여 두 프레임워크를 직접 비교하는 실습 중심 교재입니다. 각 챕터별 브랜치를 제공하므로, 원하는 시점의 완성된 코드를 바로 받아 실행할 수 있습니다.
 
 ## 프로젝트 구조
 
 ```
-vue-react-board/
+textbook-vue-react-board/
 ├── backend/         # Express + SQLite 백엔드 API (공통)
 ├── frontend-vue/    # Vue 3 + Pinia + Vue Router 프론트엔드
-└── frontend-react/  # React + React Router 프론트엔드
+└── frontend-react/  # React 18 + React Router 프론트엔드
 ```
 
-## 실행 방법
+## 기술 스택
 
-### 백엔드 실행
+### 백엔드 (공통)
+
+| 항목 | 버전 |
+|------|------|
+| Node.js | 18 이상 |
+| Express | 4.x |
+| SQLite3 | - |
+| jsonwebtoken | - |
+| bcrypt | - |
+
+### Vue 프론트엔드
+
+| 항목 | 버전 |
+|------|------|
+| Vue | 3.4.x |
+| Vite | 5.x |
+| Pinia | 2.1.x |
+| Vue Router | 4.2.x |
+| axios | - |
+| Bootstrap | 5.x |
+
+### React 프론트엔드
+
+| 항목 | 버전 |
+|------|------|
+| React | 18.2.x |
+| Vite | 5.x |
+| React Router DOM | 6.x |
+| axios | - |
+| Bootstrap | 5.x |
+
+## 저장소 사용법
+
+### 저장소 클론
 
 ```bash
+git clone https://github.com/sung2ne/textbook-vue-react-board.git
+cd textbook-vue-react-board
+```
+
+### 원하는 챕터로 이동
+
+각 브랜치에는 해당 챕터까지의 코드가 누적 적용되어 있습니다.
+
+```bash
+# PART 04의 02장까지 완성된 코드 (Vue 게시글 목록)
+git checkout part04/chapter-02
+
+# PART 06의 05장까지 완성된 코드 (API 인터셉터)
+git checkout part06/chapter-05
+```
+
+### 프로젝트 실행
+
+```bash
+# 백엔드 실행
 cd backend
 npm install
 npm run dev
 # http://localhost:3000
-```
 
-### Vue 프론트엔드 실행
-
-```bash
+# Vue 프론트엔드 실행 (새 터미널)
 cd frontend-vue
 npm install
 npm run dev
 # http://localhost:5173
-```
 
-### React 프론트엔드 실행
-
-```bash
+# React 프론트엔드 실행 (새 터미널)
 cd frontend-react
 npm install
 npm run dev
@@ -144,13 +178,12 @@ npm run dev
 | `part09/chapter-04` | 회원 관리 페이지 |
 | `part09/chapter-05` | 게시글 관리 페이지 |
 
-## 기술 스택
+## 활용 팁
 
-- **백엔드**: Node.js, Express 4.x, SQLite3, JWT, bcrypt
-- **Vue 프론트엔드**: Vue 3, Vite, Pinia, Vue Router 4, axios
-- **React 프론트엔드**: React 18, Vite, React Router 6, axios
-- **CSS 프레임워크**: Bootstrap 5
+**교재를 따라가며 직접 코딩하는 것을 추천합니다.** 저장소의 코드는 다음 상황에서 활용하세요.
 
-## 라이선스
+- 코드가 정상 동작하지 않을 때 비교 대상으로 활용
+- 특정 챕터부터 학습을 시작하고 싶을 때 해당 브랜치에서 출발
+- 전체 프로젝트 구조를 한눈에 파악하고 싶을 때 참고
 
-이 저장소는 [소설처럼 읽는 Vue vs React](https://wikidocs.net/book/18946) 교재의 실습 코드입니다.
+> PART 01은 백엔드 공통 API를 구성합니다. PART 02부터 Vue와 React 프론트엔드가 병렬로 구현됩니다.

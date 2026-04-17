@@ -1,6 +1,6 @@
 # 소설처럼 읽는 Vue vs React
 
-> 위키독스 교재: https://wikidocs.net/book/18946
+> iBetter Books 교재: https://text.ibetter.kr/vue-react
 
 Express 백엔드 API를 공유하면서 같은 기능을 Vue 3와 React로 각각 구현하여 두 프레임워크를 직접 비교하는 실습 중심 교재입니다. 각 챕터별 브랜치를 제공하므로, 원하는 시점의 완성된 코드를 바로 받아 실행할 수 있습니다.
 
